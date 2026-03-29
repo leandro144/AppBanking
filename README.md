@@ -133,22 +133,6 @@ Testes focados em comportamento (não implementação). O fluxo coberto é o de 
 
 ---
 
-## Melhorias futuras
-
-- [ ] **Autenticação real** com JWT, refresh token e `httpOnly cookies`
-- [ ] **Backend** com Node.js/Fastify + PostgreSQL
-- [ ] **PIX** — chave aleatória, CPF, e-mail, telefone
-- [ ] **Comprovante de transferência** em PDF (usando `react-pdf`)
-- [ ] **Gráficos** de evolução de saldo e gastos por categoria (`recharts`)
-- [ ] **Notificações push** para transações recebidas
-- [ ] **Multi-fator (MFA)** com TOTP (Google Authenticator)
-- [ ] **Testes E2E** com Playwright ou Cypress
-- [ ] **Internacionalização (i18n)** com `react-i18next`
-- [ ] **Acessibilidade (a11y)** — auditoria completa com axe-core
-- [ ] **PWA** — instalável no celular com service workers
-
----
-
 ## Stack utilizada
 
 | Tecnologia | Versão | Uso |

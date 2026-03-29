@@ -2,7 +2,7 @@ import type { Transaction, User } from "@/shared/types";
 
 export const mockUser: User = {
   id: "usr-001",
-  name: "Marina Costa",
+  name: "Leandro Castro",
   email: "user@ondafinance.com",
   cpf: "123.456.789-00",
   agency: "0001",
@@ -17,7 +17,7 @@ export const mockTransactions: Transaction[] = [
     description: "Salário - Tech Corp LTDA",
     amount: 8500.0,
     date: "2026-03-05T09:00:00.000Z",
-    recipientName: "Marina Costa",
+    recipientName: "Leandro Castro",
   },
   {
     id: "tx-002",
