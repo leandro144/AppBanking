@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #F0ECFF;
+  --color-primary-100: #E1D9FF;
+  --color-primary-200: #C3B3FF;
+  --color-primary-300: #A58DFF;
+  --color-primary-400: #8767FF;
+  --color-primary-500: #6C47FF;
+  --color-primary-600: #5533E0;
+  --color-primary-700: #3E22B8;
+  --color-primary-800: #281690;
+  --color-primary-900: #150B68;
+
+  --color-success-50: #E6FBF5;
+  --color-success-100: #CCF7EB;
+  --color-success-200: #99EFD7;
+  --color-success-300: #66E7C3;
+  --color-success-400: #33DFAF;
+  --color-success-500: #00C896;
+  --color-success-600: #00A07A;
+  --color-success-700: #00785C;
+  --color-success-800: #00503D;
+  --color-success-900: #00281F;
+
+  --color-danger-50: #FFF0F3;
+  --color-danger-100: #FFE0E7;
+  --color-danger-200: #FFC2CF;
+  --color-danger-300: #FFA3B7;
+  --color-danger-400: #FF859F;
+  --color-danger-500: #FF4D6D;
+  --color-danger-600: #E0325A;
+  --color-danger-700: #B81A47;
+  --color-danger-800: #900634;
+  --color-danger-900: #680021;
+
+  --color-background: hsl(250, 100%, 99%);
+  --color-foreground: hsl(250, 15%, 10%);
+  --color-card: hsl(0, 0%, 100%);
+  --color-card-foreground: hsl(250, 15%, 10%);
+  --color-muted: hsl(250, 20%, 96%);
+  --color-muted-foreground: hsl(250, 10%, 50%);
+  --color-border: hsl(250, 20%, 92%);
+  --color-input: hsl(250, 20%, 92%);
+  --color-ring: hsl(258, 100%, 64%);
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+
+  --shadow-card: 0 4px 24px rgba(108, 71, 255, 0.08);
+  --shadow-card-hover: 0 8px 32px rgba(108, 71, 255, 0.16);
+  --shadow-glow: 0 0 24px rgba(108, 71, 255, 0.3);
+  --shadow-glow-success: 0 0 24px rgba(0, 200, 150, 0.3);
+
+  --animate-fade-in: fadeIn 0.3s ease-in-out;
+  --animate-slide-up: slideUp 0.3s ease-out;
+  --animate-slide-in-right: slideInRight 0.3s ease-out;
+  --animate-bounce-light: bounceLight 0.6s ease-out;
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideInRight {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes bounceLight {
+    0% { transform: scale(0.95); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+  }
+}
+
+/* Dark mode override */
+.dark {
+  --color-background: hsl(258, 40%, 6%);
+  --color-foreground: hsl(250, 10%, 95%);
+  --color-card: hsl(258, 35%, 10%);
+  --color-card-foreground: hsl(250, 10%, 95%);
+  --color-muted: hsl(258, 30%, 14%);
+  --color-muted-foreground: hsl(250, 10%, 60%);
+  --color-border: hsl(258, 25%, 18%);
+  --color-input: hsl(258, 25%, 18%);
+}
+
+* {
+  box-sizing: border-box;
+  border-color: var(--color-border);
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  text-align: left;
+  border-inline: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #6C47FF 0%, #9C74FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sidebar-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.sidebar-nav-item.active {
+  background: linear-gradient(135deg, #6C47FF 0%, #9C74FF 100%);
+  color: white;
+  box-shadow: 0 0 24px rgba(108, 71, 255, 0.3);
+}
+
+.sidebar-nav-item:not(.active) {
+  color: var(--color-muted-foreground);
+}
+
+.sidebar-nav-item:not(.active):hover {
+  background-color: var(--color-muted);
+  color: var(--color-foreground);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 4px;
+}
